@@ -1,0 +1,100 @@
+PROJECT: RECOGNIZING KEY INFLUENCES IN SOCIAL NETWORKS
+=======================================================
+
+WHAT THIS PROJECT DOES:
+-----------------------
+This project calculates the influence_score for nodes in social networks.
+The influence_score measures how close a node is to all other nodes in the network.
+
+Formula: influence_score(u) = (n - 1) / Σ d(u, v)
+Where:
+- n is the total number of nodes
+- d(u, v) is the shortest path distance between node u and node v
+
+For unweighted graphs: shortest path = fewest edges
+For weighted graphs: shortest path = minimum total edge weight
+
+WHAT WAS IMPLEMENTED:
+--------------------
+1. Graph class: Handles unweighted graphs using adjacency lists
+   - Uses BFS (Breadth-First Search) to find shortest paths
+   
+2. WeightedGraph class: Handles weighted graphs using adjacency lists
+   - Uses Dijkstra's algorithm to find shortest paths with minimum weights
+
+3. InfluenceCalculator class: Calculates influence scores
+   - Methods for both unweighted and weighted graphs
+   - Calculates scores for all nodes in the network
+
+4. FileLoader class: Loads network data from CSV files
+   - Supports edge-list format (Node1,Node2 for unweighted)
+   - Supports weighted format (Node1,Node2,Weight for weighted)
+
+5. Program.cs: Main application that:
+   - Loads networks from CSV files
+   - Calculates influence scores for all nodes
+   - Displays results sorted by score
+   - Shows nodes with highest and least influence scores
+
+HOW TO RUN:
+-----------
+1. Make sure you have .NET 6.0 or later installed
+   - Check by running: dotnet --version
+
+2. Open a terminal/command prompt in the project folder
+
+3. Restore dependencies (if needed):
+   dotnet restore
+
+4. Build the project:
+   dotnet build
+
+5. Run the application:
+   dotnet run
+
+6. The program will:
+   - Load unweighted_network.csv and calculate scores
+   - Load weighted_network.csv and calculate scores
+   - Display all influence scores
+   - Show which nodes have highest and least influence
+
+FILES INCLUDED:
+---------------
+- SocialNetworkInfluence.csproj: Project configuration
+- Program.cs: Main application entry point
+- Graph.cs: Unweighted graph implementation
+- WeightedGraph.cs: Weighted graph implementation
+- InfluenceCalculator.cs: Influence score calculation logic
+- FileLoader.cs: CSV file loading functionality
+- unweighted_network.csv: Sample unweighted network data
+- weighted_network.csv: Sample weighted network data
+- INSTRUCTIONS.txt: This file
+
+ALGORITHMS USED:
+----------------
+- Unweighted graphs: BFS (Breadth-First Search)
+  Time complexity: O(V + E) where V = vertices, E = edges
+  
+- Weighted graphs: Dijkstra's Algorithm
+  Time complexity: O((V + E) log V) using priority queue
+
+DATA STRUCTURES:
+----------------
+- Adjacency lists for graph representation
+- Dictionary for storing distances and visited nodes
+- Priority queue for Dijkstra's algorithm
+- Lists for node collections
+
+TESTING:
+--------
+The project includes sample CSV files based on the assignment examples:
+- unweighted_network.csv: Contains the network from Figure 1
+- weighted_network.csv: Contains the network from Figure 2
+
+Expected results:
+- Unweighted: Diana should have highest score, Alicia should have least
+- Weighted: Node B should have highest score, Node J should have least
+
+You can test with other networks by creating CSV files in the same format
+and placing them in the project directory.
+

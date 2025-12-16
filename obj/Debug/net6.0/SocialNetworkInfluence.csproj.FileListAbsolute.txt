@@ -1,0 +1,14 @@
+C:\Users\AL.HAFIZ\Desktop\SocialNetworkInfluence\bin\Debug\net6.0\SocialNetworkInfluence.exe
+C:\Users\AL.HAFIZ\Desktop\SocialNetworkInfluence\bin\Debug\net6.0\SocialNetworkInfluence.deps.json
+C:\Users\AL.HAFIZ\Desktop\SocialNetworkInfluence\bin\Debug\net6.0\SocialNetworkInfluence.runtimeconfig.json
+C:\Users\AL.HAFIZ\Desktop\SocialNetworkInfluence\bin\Debug\net6.0\SocialNetworkInfluence.dll
+C:\Users\AL.HAFIZ\Desktop\SocialNetworkInfluence\bin\Debug\net6.0\SocialNetworkInfluence.pdb
+C:\Users\AL.HAFIZ\Desktop\SocialNetworkInfluence\obj\Debug\net6.0\SocialNetworkInfluence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AL.HAFIZ\Desktop\SocialNetworkInfluence\obj\Debug\net6.0\SocialNetworkInfluence.AssemblyInfoInputs.cache
+C:\Users\AL.HAFIZ\Desktop\SocialNetworkInfluence\obj\Debug\net6.0\SocialNetworkInfluence.AssemblyInfo.cs
+C:\Users\AL.HAFIZ\Desktop\SocialNetworkInfluence\obj\Debug\net6.0\SocialNetworkInfluence.csproj.CoreCompileInputs.cache
+C:\Users\AL.HAFIZ\Desktop\SocialNetworkInfluence\obj\Debug\net6.0\SocialNetworkInfluence.dll
+C:\Users\AL.HAFIZ\Desktop\SocialNetworkInfluence\obj\Debug\net6.0\refint\SocialNetworkInfluence.dll
+C:\Users\AL.HAFIZ\Desktop\SocialNetworkInfluence\obj\Debug\net6.0\SocialNetworkInfluence.pdb
+C:\Users\AL.HAFIZ\Desktop\SocialNetworkInfluence\obj\Debug\net6.0\SocialNetworkInfluence.genruntimeconfig.cache
+C:\Users\AL.HAFIZ\Desktop\SocialNetworkInfluence\obj\Debug\net6.0\ref\SocialNetworkInfluence.dll
